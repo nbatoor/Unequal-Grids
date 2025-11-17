@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graph</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <div class="col-4 bg-secondary">Butterflies</div>
+            <div class="col-4 bg-primary">Crows</div>
+            <div class="col-4 bg-danger">Snakes</div>
+        </div>
+        <div class="row mt-3">
+            <div class="col-8 text-center">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdf3aXOp4KG9F2o8rLU3rwPoA2H91VX2tb_g&s">
+                
+            </div>
+            <div class="col-4 bg-dark text-white text-center">
+               Snakes are long, legless reptiles that move by slithering. They use their tongues to sense their surroundings and help control pests like mice. Though some are venomous, most are harmless and important to the environment.
+ 
+            </div>
+        </div>
+        </div>
+</body>
+</html>
